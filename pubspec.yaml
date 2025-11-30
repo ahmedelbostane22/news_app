@@ -1,0 +1,42 @@
+name: news_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Network requests
+  dio: ^5.7.0
+
+  # State management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  carousel_slider: ^5.1.1
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  build_runner: ^2.10.4
+  json_serializable: ^6.11.3
+  shared_preferences: ^2.5.3
+  hive: ^2.2.0
+  hive_flutter: ^1.1.0
+
+  
+  
+
+flutter:
+  uses-material-design: true
+
+
